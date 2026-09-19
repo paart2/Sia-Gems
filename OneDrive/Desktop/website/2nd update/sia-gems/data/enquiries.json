@@ -1,0 +1,15 @@
+[
+  {
+    "id": "SIA-ENQ-MT5SK81K",
+    "recipientEmail": "info@siagems.com",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "phone": "Not provided",
+    "subject": "Inquiry for Rose Gold Cognac Diamond Bracelet (SGCDB70R)",
+    "productName": "Rose Gold Cognac Diamond Bracelet",
+    "productRef": "SGCDB70R",
+    "message": "Greetings Sia Gems, I would like to inquire about availability and pricing details for Rose Gold Cognac Diamond Bracelet (Ref No: SGCDB70R).",
+    "status": "RECEIVED",
+    "createdAt": "2026-08-23T12:36:41.528Z"
+  }
+]

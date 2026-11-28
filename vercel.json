@@ -4,7 +4,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "functions": {
-    "api/[kind].js": {
+    "api/*.js": {
       "maxDuration": 60
     }
   }

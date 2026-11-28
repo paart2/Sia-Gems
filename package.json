@@ -1,0 +1,36 @@
+{
+  "name": "sia-gems",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "client": "vite",
+    "server": "node server.js",
+    "build": "vite build && vite build --ssr src/prerender.jsx --outDir .prerender && node scripts/write-pages.mjs",
+    "preview": "vite preview",
+    "start": "node server.js",
+    "lint": "eslint .",
+    "mail:verify": "node scripts/verify-smtp.mjs"
+  },
+  "dependencies": {
+    "compression": "^1.8.2",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "lucide-react": "^0.475.0",
+    "nodemailer": "^6.10.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react": "^7.37.5",
+    "globals": "^17.14.0",
+    "vite": "^6.1.0"
+  }
+}
